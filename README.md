@@ -181,6 +181,7 @@ robot_descriptions: Python package to load robot description files (URDF, MJCF) 
 ## Related Awesome Lists
 
 - [Awesome-Dexterous-Manipulation](https://github.com/kingchou007/Awesome-Dexterous-Manipulation) - Resources on dexterous manipulation
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual robotics hardware, software, model, dataset, and benchmark resource guide.
 - [Awesome-Loco-Manipulation](https://github.com/aCodeDog/awesome-loco-manipulation) - Locomotion and manipulation
 - [Awesome-Robotics-Manipulation](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) - Comprehensive robot manipulation papers
 - [Awesome-What-Bimanual-Can-Do](https://github.com/xzxzxzxz/Awesome-What-Bimanual-Can-Do) - Bimanual manipulation
