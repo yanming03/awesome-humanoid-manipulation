@@ -102,6 +102,7 @@ Also see: [dex-urdf](https://github.com/dexsuite/dex-urdf) for a collection of d
 
 | Name | Description | Link |
 |------|-------------|------|
+| BotsTest AI Lab | Zero-install browser MuJoCo 4.2.0 WASM & Rapier3D workbench across 74 Menagerie robots (11 humanoids, 6 dexterous hands, 26 arms) with 3-tier verified tasks | [[website](https://ai.botstest.com/)] |
 | ManiSkill | GPU-parallelized robotics simulator with dexterous manipulation tasks | [[github](https://github.com/haosulab/ManiSkill)] [[doc](https://www.maniskill.ai/)] |
 | Isaac Lab | NVIDIA Isaac Sim-based robot learning framework with dexterous manipulation support | [[github](https://github.com/isaac-sim/IsaacLab)] |
 | DexGraspNet | Large-scale robotic dexterous grasp dataset for general objects | [[github](https://github.com/PKU-EPIC/DexGraspNet)] [[paper](https://arxiv.org/abs/2210.02697)] |
